@@ -51,6 +51,21 @@ R2_BUCKET_NAME=<bucket-name> \
 node upload-to-r2.mjs
 ```
 
+## Cloudflare のキャッシュ設定
+
+`honokak.osaka` ゾーンの [Cache Rule](./cache-rule.json) は `cdn.honokak.osaka` のみに適用されます。Cloudflare エッジとブラウザは R2 の `Cache-Control` に従います。ヘッダーがない場合、エッジではキャッシュしません。
+
+- テーマファイル（CSS・JS・フォントなど）の有効期間は30日
+- `index.html` の有効期間は1時間
+
+同じ URL のファイルを差し替えても、ブラウザに古い内容が残ることがあります。テーマの更新時は新しいバージョンの URL を使用してください。
+
+`cache-rule.json` は適用済みの設定の記録です。編集しても自動反映されません。配信の確認には次のコマンドを複数回実行し、`CF-Cache-Status` が `HIT` になることを確認します。
+
+```bash
+curl -sS -D - -o /dev/null https://cdn.honokak.osaka/index.html
+```
+
 ## LICENSE
 
 MIT LICENSE

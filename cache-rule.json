@@ -1,0 +1,16 @@
+{
+  "ref": "honoka_cdn_r2",
+  "description": "Cache cdn.honokak.osaka using R2 Cache-Control",
+  "expression": "(http.host eq \"cdn.honokak.osaka\")",
+  "action": "set_cache_settings",
+  "action_parameters": {
+    "cache": true,
+    "edge_ttl": {
+      "mode": "bypass_by_default"
+    },
+    "browser_ttl": {
+      "mode": "respect_origin"
+    }
+  },
+  "enabled": true
+}
