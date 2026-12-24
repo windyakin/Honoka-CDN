@@ -1,67 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>cdn.HonokaK.osaka</title>
-
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700,600">
-	<style type="text/css">
-		body { font-family: 'Open Sans', sans-serif; }
-		ul > li > ul > li {	margin-bottom: 1em; }
+	<style>
+		body { max-width: 48rem; margin: 3rem auto; padding: 0 1rem; font: 1rem/1.6 system-ui, sans-serif; }
+		pre { overflow-x: auto; padding: 1rem; background: #f3f5f7; }
+		li { margin-bottom: .5rem; }
+		footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd; }
+		footer p { display: inline; }
+		footer p + p::before { content: "·"; margin-right: .25em; }
 	</style>
-
 </head>
 <body>
-<h1>cdn.HonokaK.osaka (Open Beta)</h1>
-<p>\Fight dayo!/</p>
-<p>This is **POOR** CDN Server</p>
-<ul>
-	<li><s>NOT able to withstand significant access :(</s> <strong>2015-12-18 Support CloudFlare!</strong></li>
-	<li><s>NOT support access by SSL :(</s> <strong>2015-12-04 Support SSL and HTTP/2!</strong></li>
-	<li>NOT automated Upload is manpower :(</li>
-</ul>
+<main>
+	<h1>cdn.HonokaK.osaka</h1>
+	<p><strong>This CDN is maintained for archival purposes only.</strong> It keeps past releases of Honoka, Umi, Nico, and Rin available for existing sites.</p>
 
-<h2>Using</h2>
-<pre>http://cdn.honokak.osaka/&lt;theme&gt;/&lt;version&gt;/css/bootstrap.min.css</pre>
+	<h2>Example stylesheet link</h2>
+	<pre><code>&lt;link
+  rel="stylesheet"
+  href="https://cdn.honokak.osaka/honoka/4.3.1/css/bootstrap.min.css"
+  integrity="sha384-w8CDzZjFj1TXC48D0C2xZzbahFBpA2r/B/V6gcqE71V2lSY/rpZAPwjTdD1rLzeu"
+  crossorigin="anonymous"
+&gt;</code></pre>
+	<p>We recommend using Subresource Integrity (SRI) when loading external stylesheets and scripts. The hash below is specific to the minified Honoka 4.3.1 stylesheet. Use the matching hash for each file and version.</p>
 
-<h3>Support theme</h3>
-<ul>
-	<li>
-		<code>honoka</code> (<a href="https://github.com/windyakin/Honoka">windyakin/Honoka</a>)
-		<ul>
-			<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/honoka">Support Versions</a></li>
-		</ul>
-	</li>
-	<li>
-		<code>umi</code> (<a href="https://github.com/NKMR6194/Umi">NKMR6194/Umi</a>)
-		<ul>
-			<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/umi">Support Versions</a></li>
-		</ul>
-	</li>
-	<li>
-		<code>nico</code> (<a href="https://github.com/kubosho/Nico">kubosho/Nico</a>)
-		<ul>
-			<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/nico">Support Versions</a></li>
-		</ul>
-	</li>
-	<li>
-		<code>rin</code> (<a href="https://github.com/raryosu/Rin">raryosu/Rin</a>)
-		<ul>
-			<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/rin">Support Versions</a></li>
-		</ul>
-	</li>
-</ul>
-
-<h2>Example</h2>
-<pre>http://cdn.honokak.osaka/honoka/3.3.5-c/css/bootstrap.min.css</pre>
-
-<h2>Easter egg</h2>
-<p>Please check HTTP response header ;)</p>
-<pre>$ curl -I cdn.honokak.osaka</pre>
-
-<hr>
-<address>Powered by <a href="//www.cloudflare.com/">CloudFlare</a></address>
-<script src="https://twemoji.maxcdn.com/twemoji.min.js"></script>
-<script>twemoji.parse(document.body);</script>
+	<h2>Archived themes</h2>
+	<p>Archived stylesheets use the following URL format.</p>
+	<pre><code>https://cdn.honokak.osaka/{theme}/{version}/css/bootstrap.min.css</code></pre>
+	<ul>
+		<li>
+			<a href="https://github.com/windyakin/Honoka"><code>honoka</code></a>
+			<ul>
+				<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/honoka">Honoka versions</a></li>
+			</ul>
+		</li>
+		<li>
+			<a href="https://github.com/NKMR6194/Umi"><code>umi</code></a>
+			<ul>
+				<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/umi">Umi versions</a></li>
+			</ul>
+		</li>
+		<li>
+			<a href="https://github.com/kubosho/Nico"><code>nico</code></a>
+			<ul>
+				<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/nico">Nico versions</a></li>
+			</ul>
+		</li>
+		<li>
+			<a href="https://github.com/raryosu/Rin"><code>rin</code></a>
+			<ul>
+				<li><a href="https://github.com/windyakin/Honoka-CDN/tree/master/content/rin">Rin versions</a></li>
+			</ul>
+		</li>
+	</ul>
+</main>
+<footer>
+	<p><a href="https://github.com/windyakin/Honoka-CDN">Honoka CDN on GitHub</a></p>
+	<p>Hosted on Cloudflare R2</p>
+</footer>
 </body>
 </html>
