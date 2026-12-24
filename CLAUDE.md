@@ -11,8 +11,6 @@ Honoka をはじめとする Bootstrap テーマの CDN (`cdn.honokak.osaka`) �
   - `content/index.html` - ランディングページ
 - `upload-to-r2.mjs` - R2 アップロードスクリプト (Node.js, ES Module)
 - `package.json` - `@aws-sdk/client-s3` への依存
-- `nginx/` - 旧構成 (Docker/nginx) の設定ファイル。現在は使用していない
-- `Dockerfile`, `docker-compose.yml` - 旧構成。現在は使用していない
 
 ## R2 アップロードスクリプト
 
